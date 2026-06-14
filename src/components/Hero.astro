@@ -6,7 +6,7 @@
     <div class="space-y-8">
       <div class="inline-flex items-center gap-2 px-4 py-2 bg-gray-750/10 rounded-full text-sm font-medium text-gray-750/70">
         <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-        v1.0.0 — Бесплатно для Windows
+        <span id="version-badge">v1.0.0</span> — Бесплатно для Windows
       </div>
       <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05]">
         <span class="text-gray-750">PressIt</span><br />
@@ -34,3 +34,13 @@
     </div>
   </div>
 </section>
+
+<script>
+  fetch('https://api.github.com/repos/horr1ble171/PressIt/releases/latest')
+    .then(r => r.json())
+    .then(data => {
+      const badge = document.getElementById('version-badge');
+      if (badge && data.tag_name) badge.textContent = data.tag_name;
+    })
+    .catch(() => {});
+</script>
