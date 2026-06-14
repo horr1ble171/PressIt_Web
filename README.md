@@ -1,46 +1,47 @@
-# Astro Starter Kit: Basics
+# PressIt Web
 
-```sh
-npm create astro@latest -- --template basics
+Сайт-лендинг для **PressIt** — Windows-утилиты для эмуляции длительного удержания клавиш и их последовательных нажатий по сценарию.
+
+## Стек
+
+- [Astro](https://astro.build) — статический генератор
+- TypeScript
+- [TailwindCSS v4](https://tailwindcss.com) — стилизация
+- [GSAP](https://gsap.com) — анимации (ScrollTrigger)
+
+## Структура
+
+```
+src/
+├── components/
+│   ├── Hero.astro     — главный блок (заголовок, лого, кнопки)
+│   ├── Navbar.astro   — навигация (удалена, файл сохранён)
+│   └── Footer.astro   — подвал (ссылки, ©)
+├── layouts/
+│   └── Layout.astro   — общий шаблон (шрифты, SEO, фавиконки)
+├── pages/
+│   ├── index.astro    — главная страница
+│   ├── policy.astro   — политика конфиденциальности
+│   └── terms.astro    — условия пользования
+└── styles/
+    └── global.css     — глобальные стили, тема Tailwind
+public/
+├── logo.png           — логотип
+├── favicon.ico        — фавиконки
+└── ...
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Цвета
 
-## 🚀 Project Structure
+- Фон: `#f2f2f2`
+- Тёмный: `#37474f`
+- Акцент: `#546e7a`
+- Акцент светлый: `#78909c`
 
-Inside of your Astro project, you'll see the following folders and files:
+## Команды
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```bash
+npm run dev      # Запуск dev-сервера (localhost:4321)
+npm run build    # Сборка в dist/
+npm run preview  # Превью собранного сайта
 ```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
